@@ -105,5 +105,21 @@ while True:
                 print("The ammount must be greater  than zero!")
                 continue
 
+        if transaction_type == "Income":        
+            print("TRANSACTION CATEGORIES".center(90))
+            print("-" * 90)
+            print("1 - SALARY (WEEKLY)")
+            print("2 - SALARY (MONTHLY)")
+            print("3 - BUSINESS")
+            print("3 - GIFT")
+            print("4 - OTHER")
+            print("-" * 90)
+
+        elif transaction_type == "Expense":
+            print("TRANSACTION CATEGORIES".center(90))
+            print("-" * 90)
+            print("PLACEHOLDER")
+            print("-" * 90)
+            
     else:
         print("You selected option:", choice)
